@@ -143,7 +143,7 @@ def main() -> None:
             mapping=mapping,
             protocol=protocol,
             name=(
-                f"achira_tyk2_{mapping.componentA.name}_to_"
+                f"acme_tyk2_{mapping.componentA.name}_to_"
                 f"{mapping.componentB.name}_short_rbfe"
             ),
         )
